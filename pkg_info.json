@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Ptroglodytes.UCSC.panTro2_1.4.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Ptroglodytes.UCSC.panTro2",
+  "source_ver": "src/contrib/BSgenome.Ptroglodytes.UCSC.panTro2_1.4.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Ptroglodytes.UCSC.panTro2_1.4.0.tar.gz",
+  "version": "1.4.0"
+}
